@@ -7,7 +7,7 @@
 | 단계 | 아티팩트 | GitHub 구현 |
 |---|---|---|
 | Plan | `intent` | `.github/ISSUE_TEMPLATE/intent.yml` (+ CODEOWNERS 승인) |
-| Design | `docs/specs/*.md` | spec PR, `docs/specs/` 는 CODEOWNERS 보호 |
+| Design | `docs/architecture.md`, `docs/specs/<단위>.md` | spec PR, `docs/specs/` 는 CODEOWNERS 보호 |
 | Build | `docs/plans/*.md` | `claude.yml` (`@claude` 멘션), `CLAUDE.md`, `.claude/settings.json` 훅 |
 | Test | eval 스위트 | `ci.yml` (lint/test/build) + `evals` 잡 |
 | Review/Deploy | PR 리뷰, 배포 | `claude-review.yml`, `deploy.yml` (production Environment 승인), `rollback.yml` |
