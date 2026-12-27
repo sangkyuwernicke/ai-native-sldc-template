@@ -7,6 +7,7 @@
 
 - 상태: draft | approved
 - 위험도: low | medium | high
+- 관련 intent: #<이슈번호> (이슈가 늘면 이어서 적는다)
 
 ## 요구사항
 -

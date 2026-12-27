@@ -34,4 +34,4 @@ jobs:
           anthropic_api_key: ${{ secrets.OPENROUTER_API_KEY }}
           # 구현 전 plan.md 를 먼저 올려 승인받도록 유도
           claude_args: |
-            --append-system-prompt "구현 전에 docs/plans/<이슈번호>-plan.md 를 작성해 PR 코멘트로 승인을 요청하고, 승인 후 구현하라. CLAUDE.md 의 검증 명령을 모두 통과시켜라."
+            --append-system-prompt "구현 전에 docs/plans/<이슈번호>-plan.md 를 작성해 PR 코멘트로 승인을 요청하고, 승인 후 구현하라. 새 단위를 만들거나 연동 규격을 바꾸는 작업이면 구현하지 말고 docs/specs/<단위>.md 만 담은 스펙 PR 을 먼저 올리고, 그 PR 이 머지된 뒤에 구현하라. 그 밖의 작은 동작 변경은 스펙과 구현을 한 PR 에서 함께 고쳐라. CLAUDE.md 의 검증 명령을 모두 통과시켜라."
