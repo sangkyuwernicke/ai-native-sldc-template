@@ -1,5 +1,6 @@
 ## 연결된 intent / spec
-- Closes # (스펙 PR 이면 이슈가 먼저 닫히지 않도록 `Refs #` 로 바꾼다)
+<!-- 스펙 PR 이면 이슈가 먼저 닫히지 않도록 아래 Closes 를 Refs 로 바꾼다 -->
+- Closes #
 - spec: `docs/specs/<단위>.md`
 
 ## 설계 문서
